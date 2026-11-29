@@ -151,51 +151,6 @@
       ]
     },
     {
-      "name": "@axiaohungry/dsh-llm-workbuddy",
-      "title": {
-        "en": "WorkBuddy channel",
-        "zh": "WorkBuddy 模型通道"
-      },
-      "description": {
-        "en": "Adds WorkBuddy models to DeepSeek Harness through a WorkBuddy API key or sign-in token, including reverse-proxy calls and credit lookup.",
-        "zh": "通过 WorkBuddy API Key 或 WorkBuddy 登录令牌为 DeepSeek Harness 接入 WorkBuddy 模型（含反向代理调用与积分查询）。"
-      },
-      "icon": "icons/axiaohungry__dsh-llm-workbuddy.svg",
-      "author": "Axiaohungry",
-      "homepage": "https://github.com/mistake52/dsh-private-pluginsmarket#readme",
-      "repository": {
-        "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-        "directory": "packages/dsh-llm-workbuddy"
-      },
-      "metadata": {
-        "category": "model",
-        "labels": [
-          "third-party"
-        ],
-        "keywords": [
-          "llm",
-          "provider",
-          "workbuddy",
-          "workbuddy-api"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.3.27",
-          "publishTimestamp": 1795949245,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "be5c6bf2113c3d7e10219acaa5012e1377e4f140",
-            "path": "packages/dsh-llm-workbuddy"
-          },
-          "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
-          }
-        }
-      ]
-    },
-    {
       "name": "dsh-plugin-env",
       "title": {
         "en": "Plugin Env (Conda)",
