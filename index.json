@@ -93,11 +93,11 @@
       "versions": [
         {
           "version": "0.92.1",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-chatgpt-subscription"
           },
           "engines": {
@@ -137,11 +137,11 @@
       "versions": [
         {
           "version": "0.2.1",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-jev-kb"
           },
           "engines": {
@@ -181,11 +181,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-plugin-env"
           },
           "engines": {
@@ -226,11 +226,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-ppt-master"
           },
           "engines": {
@@ -270,12 +270,12 @@
       },
       "versions": [
         {
-          "version": "0.1.5",
-          "publishTimestamp": 1796200792,
+          "version": "0.1.6",
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-rag-client"
           },
           "engines": {
@@ -315,11 +315,11 @@
       "versions": [
         {
           "version": "0.4.2",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-skill-init"
           },
           "engines": {
@@ -361,11 +361,11 @@
       "versions": [
         {
           "version": "0.41.0",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/dsh-vision-bench"
           },
           "engines": {
@@ -404,11 +404,11 @@
       "versions": [
         {
           "version": "1.8.0",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "packages/qt-development-skills"
           },
           "engines": {
@@ -449,11 +449,11 @@
       "versions": [
         {
           "version": "6.8.0",
-          "publishTimestamp": 1796200792,
+          "publishTimestamp": 1796205927,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "6e1fac27808c7e3e0e1952cc1d815f06bad73fbe",
+            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
             "path": "vendors/ppt-master"
           },
           "engines": {
