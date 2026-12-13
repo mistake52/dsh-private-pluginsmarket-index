@@ -92,16 +92,16 @@
       },
       "versions": [
         {
-          "version": "0.92.1",
-          "publishTimestamp": 1796205927,
+          "version": "1.38.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-chatgpt-subscription"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-alpha.5 <0.3.1-0"
           }
         }
       ]
@@ -136,16 +136,16 @@
       },
       "versions": [
         {
-          "version": "0.2.1",
-          "publishTimestamp": 1796205927,
+          "version": "0.2.2",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-jev-kb"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -180,16 +180,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1796205927,
+          "version": "0.2.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-plugin-env"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -225,16 +225,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1796205927,
+          "version": "0.2.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-ppt-master"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -270,16 +270,16 @@
       },
       "versions": [
         {
-          "version": "0.1.6",
-          "publishTimestamp": 1796205927,
+          "version": "0.1.7",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-rag-client"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -314,16 +314,16 @@
       },
       "versions": [
         {
-          "version": "0.4.2",
-          "publishTimestamp": 1796205927,
+          "version": "0.4.3",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-skill-init"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -360,16 +360,16 @@
       },
       "versions": [
         {
-          "version": "0.41.0",
-          "publishTimestamp": 1796205927,
+          "version": "0.42.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/dsh-vision-bench"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -403,16 +403,16 @@
       },
       "versions": [
         {
-          "version": "1.8.0",
-          "publishTimestamp": 1796205927,
+          "version": "1.8.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "packages/qt-development-skills"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
@@ -448,16 +448,16 @@
       },
       "versions": [
         {
-          "version": "6.8.0",
-          "publishTimestamp": 1796205927,
+          "version": "6.8.1",
+          "publishTimestamp": 1797172252,
           "source": {
             "type": "git",
             "url": "https://github.com/mistake52/dsh-private-pluginsmarket",
-            "commit": "8fe5f1e5e6ca723027cd451a36619256088d78bd",
+            "commit": "e2ad16f7c53d1c55d848555027d5fe8308c776b5",
             "path": "vendors/ppt-master"
           },
           "engines": {
-            "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            "dsh": ">=0.2.1-rc.1 <0.3.1-0"
           }
         }
       ]
